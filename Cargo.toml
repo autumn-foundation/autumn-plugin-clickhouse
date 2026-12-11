@@ -10,6 +10,10 @@ keywords = ["autumn", "clickhouse", "olap", "analytics", "plugin"]
 categories = ["web-programming", "database"]
 exclude = [".github/", "docs/", "CLAUDE.md", "clippy.toml", "proptest-regressions/"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [features]
 # `tls` enables HTTPS ClickHouse URLs (for example ClickHouse Cloud) through rustls.
 default = ["tls"]
